@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Manual Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/manual-testing-new/",
+    "test_type": "K",
+    "description": "Multi-choice test that measures the knowledge of the software testing life cycle, testing tools and techniques, design of test cases and generation of test reports.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Spring (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+    "test_type": "K",
+    "description": "Multi-choice test that measures the knowledge of Spring core, AOP, IOC container and transactions.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+    "test_type": "K",
+    "description": "Multi-choice test that measures the knowledge of SQL queries, data manipulation and transaction processing.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Marketing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/marketing-new/",
+    "test_type": "K",
+    "description": "Multi-choice test that measures the conceptual knowledge of marketing principles, market research, consumer behavior, brand management, sales management, channel management and advertisement management.",
+    "job_levels": ["Graduate", "Manager", "Mid-Professional", "Professional Individual Contributor", "Supervisor"],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Human Resources (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/human-resources-new/",
+    "test_type": "K",
+    "description": "Multi-choice test that measures the candidate's knowledge and understanding of the basic concepts of Human Resources Management like planning, training and development, performance appraisal, compensation management, etc. It also evaluates the candidate's understanding of organizational behavior in different organizational structures.",
+    "job_levels": ["Graduate", "Manager", "Mid-Professional", "Professional Individual Contributor", "Supervisor"],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Occupational Personality Questionnaire OPQ32r",
+    "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "test_type": "P",
+    "description": "One of the most widely used and respected measures of workplace behavioural style in the world. Provides a clear framework for understanding the impact of personality on job performance, giving HR professionals and managers relevant and accurate information to make fast, well-informed people decisions.",
+    "job_levels": ["Graduate", "Manager", "Mid-Professional", "Professional Individual Contributor", "Supervisor", "Director", "Executive"],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Global Skills Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "test_type": "A E B C D P",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": ".NET Framework 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": ".NET MVC (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvc-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": ".NET MVVM (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvvm-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": ".NET WCF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wcf-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": ".NET WPF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wpf-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": ".NET XAML (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-xaml-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Accounts Payable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Accounts Payable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-simulation-new/",
+    "test_type": "S",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Accounts Receivable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Accounts Receivable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-simulation-new/",
+    "test_type": "S",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "ADO.NET (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ado-net-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Adobe Experience Manager (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-experience-manager-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Adobe Photoshop CC",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-photoshop-cc/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Aeronautical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aeronautical-engineering-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Aerospace Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aerospace-engineering-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Agile Software Development",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-software-development/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Agile Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-testing-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "AI Skills",
+    "url": "https://www.shl.com/products/product-catalog/view/ai-skills/",
+    "test_type": "P",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Amazon Web Services (AWS) Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Android Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/android-development-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Angular 6 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angular-6-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "AngularJS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angularjs-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  },
+  {
+    "name": "Apache Hadoop (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hadoop-new/",
+    "test_type": "K",
+    "description": "",
+    "job_levels": [],
+    "remote_testing": false,
+    "adaptive_irt": false
+  }
+]

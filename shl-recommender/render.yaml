@@ -1,0 +1,28 @@
+# Render Blueprint — lets Render auto-configure the service from this repo
+# instead of manual dashboard clicks. See: https://render.com/docs/blueprint-spec
+#
+# Usage: on Render's dashboard, "New +" -> "Blueprint" -> connect this repo.
+# Render will read this file, provision the service, and prompt you to fill
+# in the "sync: false" env vars (secrets) before the first deploy.
+
+services:
+  - type: web
+    name: shl-recommender
+    runtime: docker
+    plan: free
+    region: oregon          # change if you want a different Render region
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_API_KEY
+        sync: false          # secret — you'll be prompted to paste it in the dashboard
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_MODEL
+        value: llama-3.3-70b-versatile
+      - key: CATALOG_PATH
+        value: data/catalog.json
+      - key: RETRIEVAL_TOP_K
+        value: "25"
+      - key: MAX_TURNS
+        value: "8"

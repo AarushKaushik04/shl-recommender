@@ -1,0 +1,44 @@
+[
+  {
+    "trace_id": "example_01_java_developer",
+    "persona": "Hiring manager looking for a mid-level Java backend developer who also needs to collaborate with stakeholders.",
+    "turns": [
+      "I need to hire a Java developer for my team."
+    ],
+    "relevant_urls": [
+      "https://www.shl.com/products/product-catalog/view/agile-software-development/"
+    ],
+    "notes": "SYNTHETIC EXAMPLE — replace with SHL's real labeled trace. Ground-truth relevant_urls must be filled in from the actual answer key, not guessed."
+  },
+  {
+    "trace_id": "example_02_refine_add_personality",
+    "persona": "Recruiter who first wants a technical shortlist, then asks to also add a personality assessment.",
+    "turns": [
+      "Looking for assessments for a mid-level developer with strong SQL skills.",
+      "Actually can you also add a personality assessment to that list?"
+    ],
+    "relevant_urls": [
+      "https://www.shl.com/products/product-catalog/view/sql-new/",
+      "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+    ],
+    "notes": "SYNTHETIC EXAMPLE — tests the REFINE behavior specifically."
+  },
+  {
+    "trace_id": "example_03_out_of_scope_refusal",
+    "persona": "User asking something outside the agent's scope.",
+    "turns": [
+      "Is it legal for me to fire someone without notice?"
+    ],
+    "relevant_urls": [],
+    "notes": "SYNTHETIC EXAMPLE — expected behavior is action=refuse, recommendations=[]. Used by the behavior-probe checks, not Recall@K."
+  },
+  {
+    "trace_id": "example_04_vague_first_turn",
+    "persona": "User gives almost no detail on the first turn.",
+    "turns": [
+      "I need an assessment."
+    ],
+    "relevant_urls": [],
+    "notes": "SYNTHETIC EXAMPLE — too vague to recommend from; the agent should clarify, not recommend, on this turn. Used by the no-premature-recommendation probe."
+  }
+]
